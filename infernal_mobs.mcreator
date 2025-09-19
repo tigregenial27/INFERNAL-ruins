@@ -1,0 +1,538 @@
+{
+  "mod_elements": [
+    {
+      "name": "Pigman",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pigman",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/entity/PigmanEntity.java",
+          "src/main/resources/assets/infernal_ruins/models/item/pigman_spawn_egg.json",
+          "src/main/java/net/mcreator/infernalmobs/client/renderer/PigmanRenderer.java",
+          "src/main/resources/data/infernal_ruins/forge/biome_modifier/pigman_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "Zombieoflava",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zombieoflava",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/client/renderer/ZombieoflavaRenderer.java",
+          "src/main/resources/data/infernal_ruins/forge/biome_modifier/zombieoflava_biome_modifier.json",
+          "src/main/java/net/mcreator/infernalmobs/entity/ZombieoflavaEntity.java",
+          "src/main/resources/assets/infernal_ruins/models/item/zombieoflava_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Zobieoflavadistace",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zobieoflavadistace",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/infernal_ruins/models/item/zobieoflavadistace_spawn_egg.json",
+          "src/main/java/net/mcreator/infernalmobs/client/renderer/ZobieoflavadistaceRenderer.java",
+          "src/main/resources/data/infernal_ruins/forge/biome_modifier/zobieoflavadistace_biome_modifier.json",
+          "src/main/java/net/mcreator/infernalmobs/entity/ZobieoflavadistaceEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Ancientdust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancientdust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/infernal_ruins/models/item/ancientdust.json",
+          "src/main/java/net/mcreator/infernalmobs/item/AncientdustItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Ancientdustcraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancientdustcraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/ancientdustcraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Netheritescrapcraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netheritescrapcraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/netheritescrapcraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Netheriteswordbroken",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netheriteswordbroken",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/infernal_ruins/models/item/netheriteswordbroken.json",
+          "src/main/java/net/mcreator/infernalmobs/item/NetheriteswordbrokenItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Netheriteswordbrokencraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netheriteswordbrokencraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/netheriteswordbrokencraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Netheriteswordbrokenfire",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netheriteswordbrokenfire",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/netheriteswordbrokenfire.json"
+        ]
+      }
+    },
+    {
+      "name": "ZombieoflavaEntityDies",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zombieoflava_entity_dies",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/procedures/ZombieoflavaEntityDiesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ancientparticule",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancientparticule",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/item/AncientparticuleItem.java",
+          "src/main/resources/assets/infernal_ruins/models/item/ancientparticule.json"
+        ]
+      }
+    },
+    {
+      "name": "Ancintparticulecraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancintparticulecraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/ancintparticulecraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Ancientparticulecraft1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancientparticulecraft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/ancientparticulecraft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Infernalhell",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infernaltuins",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/worldgen/biome/infernaltuins.json"
+        ]
+      }
+    },
+    {
+      "name": "Fire",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fire",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/procedures/FireProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Zombieoflavadrop",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zombieoflavadrop",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/loot_tables/entities/zombieoflava.json"
+        ]
+      }
+    },
+    {
+      "name": "ZOBIEOFLAVADISTACED",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zobieoflavadistaced",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/loot_tables/entities/zobieoflavadistace.json"
+        ]
+      }
+    },
+    {
+      "name": "Pigmand",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pigmand",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/loot_tables/entities/pigman.json"
+        ]
+      }
+    },
+    {
+      "name": "Cuero",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cuero",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/cuero.json"
+        ]
+      }
+    },
+    {
+      "name": "Ilo",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ilo",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/ilo.json"
+        ]
+      }
+    },
+    {
+      "name": "Sadle",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sadle",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/sadle.json"
+        ]
+      }
+    },
+    {
+      "name": "Chainarmor",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chainarmor",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/chainarmor.json"
+        ]
+      }
+    },
+    {
+      "name": "Helmet",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "helmet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "Legins",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legins",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/legins.json"
+        ]
+      }
+    },
+    {
+      "name": "Boots",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/boots.json"
+        ]
+      }
+    },
+    {
+      "name": "Goldenapleeenchant",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goldenapleeenchant",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/goldenapleeenchant.json"
+        ]
+      }
+    },
+    {
+      "name": "Ironhorse",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ironhorse",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/ironhorse.json"
+        ]
+      }
+    },
+    {
+      "name": "Goldhorse",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goldhorse",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/goldhorse.json"
+        ]
+      }
+    },
+    {
+      "name": "Diamonthorse",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamonthorse",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/diamonthorse.json"
+        ]
+      }
+    },
+    {
+      "name": "Fireball",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fireball",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/infernalmobs/entity/FireballEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Magmacrackeddeepslatebricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magmacrackeddeepslatebricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/infernal_ruins/models/block/magmacrackeddeepslatebricks.json",
+          "src/main/resources/assets/infernal_ruins/models/item/magmacrackeddeepslatebricks.json",
+          "src/main/java/net/mcreator/infernalmobs/block/MagmacrackeddeepslatebricksBlock.java",
+          "src/main/resources/data/infernal_ruins/loot_tables/blocks/magmacrackeddeepslatebricks.json",
+          "src/main/resources/assets/infernal_ruins/blockstates/magmacrackeddeepslatebricks.json"
+        ]
+      }
+    },
+    {
+      "name": "Vault",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vault",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/worldgen/structure/vault.json",
+          "src/main/resources/data/infernal_ruins/worldgen/structure_set/vault.json",
+          "src/main/resources/data/infernal_ruins/worldgen/template_pool/vault.json"
+        ]
+      }
+    },
+    {
+      "name": "Magadepslade",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magadepslade",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/recipes/magadepslade.json"
+        ]
+      }
+    },
+    {
+      "name": "Tower",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tower",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/worldgen/structure/tower.json",
+          "src/main/resources/data/infernal_ruins/worldgen/structure_set/tower.json",
+          "src/main/resources/data/infernal_ruins/worldgen/template_pool/tower.json"
+        ]
+      }
+    },
+    {
+      "name": "Firetower",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "firetower",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/infernal_ruins/worldgen/structure_set/firetower.json",
+          "src/main/resources/data/infernal_ruins/worldgen/structure/firetower.json",
+          "src/main/resources/data/infernal_ruins/worldgen/template_pool/firetower.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:Magmacrackeddeepslatebricks"
+    ],
+    "BIOMES:minecraft:has_structure/mineshaft_mesa": [
+      "~CUSTOM:Infernalhell"
+    ],
+    "BIOMES:minecraft:has_structure/nether_fortress": [
+      "~CUSTOM:Infernalhell"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:Netheriteswordbroken"
+    ],
+    "BIOMES:minecraft:has_structure/ruined_portal_nether": [
+      "~CUSTOM:Infernalhell"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "entity.infernal_ruins.zobieoflavadistace": "Lavazombie",
+      "biome.infernal_ruins.infernaltuins": "Infernal ruins",
+      "item.infernal_mobs.ancientdust": "Ancient dust",
+      "block.infernal_mobs.magmacrackeddeepslatebricks": "Magma cracked deepslate bricks",
+      "item.infernal_ruins.ancientparticule": "Ancient particule",
+      "item.infernal_ruins.ancientdust": "Ancient dust",
+      "entity.infernal_ruins.zombieoflava": "Lavazombie",
+      "entity.infernal_mobs.pigman": "Pigman",
+      "entity.infernal_mobs.zombieoflava": "Lavazombie",
+      "item.infernal_mobs.netheriteswordbroken": "Netherite sword broken",
+      "item.infernal_ruins.zombieoflava_spawn_egg": "Lavazombie Spawn Egg",
+      "item.infernal_ruins.zobieoflavadistace_spawn_egg": "Lavazombie Spawn Egg",
+      "entity.infernal_mobs.zobieoflavadistace": "Lavazombie",
+      "item.infernal_mobs.pigman_spawn_egg": "Pigman Spawn Egg",
+      "block.infernal_ruins.magmacrackeddeepslatebricks": "Magma cracked deepslate bricks",
+      "item.infernal_mobs.zobieoflavadistace_spawn_egg": "Lavazombie Spawn Egg",
+      "biome.infernal_mobs.infernaltuins": "Infernal ruins",
+      "item.infernal_mobs.zombieoflava_spawn_egg": "Lavazombie Spawn Egg",
+      "item.infernal_mobs.ancientparticule": "Ancient particule",
+      "item.infernal_ruins.netheriteswordbroken": "Netherite sword broken",
+      "item.infernal_ruins.pigman_spawn_egg": "Pigman Spawn Egg",
+      "entity.infernal_ruins.pigman": "Pigman"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "infernal_ruins",
+    "modName": "INFERNAL ruins",
+    "version": "1.0.0",
+    "author": "sebas, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "modPicture": "infernal_ruins",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.infernalmobs"
+  },
+  "mcreatorVersion": 202400452410
+}
